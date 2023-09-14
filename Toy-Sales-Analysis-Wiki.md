@@ -5,7 +5,7 @@ Welcome to the project wiki for the Descriptive Analysis of Toy Store Sales Data
 
 **Project Overview**
 
-The Descriptive Analysis of Toy Store Sales Data Project aims to provide valuable insights from sales data obtained from a fictional Australian toy store. The project utilizes MySQL for data storage, querying, and preprocessing, as well as Tableau for intuitive visualization. The objective is to offer a comprehensive overview of sales trends, customer behavior, and product performance.
+The Descriptive Analysis of Toy Store Sales Data Project aims to provide valuable insights from sales data obtained from a fictional Australian toy store. The project utilizes Python for data creation and preprocessing, MySQL for data storage, and querying, as well as Tableau for intuitive visualization. The objective is to offer a comprehensive overview of sales trends, customer behavior, and product performance.
 
 **Objectives**
 
